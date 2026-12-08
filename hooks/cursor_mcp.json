@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "github-compressed": {
+      "command": "lactok",
+      "args": [
+        "mcp",
+        "--budget",
+        "6000",
+        "--",
+        "npx",
+        "-y",
+        "@modelcontextprotocol/server-github"
+      ]
+    },
+    "postgres-compressed": {
+      "command": "lactok",
+      "args": [
+        "mcp",
+        "--lossless",
+        "--",
+        "npx",
+        "-y",
+        "@modelcontextprotocol/server-postgres",
+        "postgresql://localhost/mydb"
+      ]
+    }
+  }
+}

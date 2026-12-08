@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Bash|Read|Grep",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python /path/to/LACTOK/hooks/lactok_hook.py"
+          }
+        ]
+      }
+    ]
+  }
+}
