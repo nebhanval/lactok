@@ -16,7 +16,7 @@
 | **Enterprise Commercial License** | Permissive proprietary license for organizations with `>= 25` employees or OEM/SaaS redistribution + Pro Pack | **\$499 / year** |
 
 **Purchase instantly (automated receipt & license via Polar.sh):**
-- Checkout: *(Polar.sh checkout link — add after creating product)*
+- Checkout: **[Buy on Polar.sh](https://buy.polar.sh/polar_cl_wUl4QyQrIvwf12UkMzQL92LGvn2R8VtUH45TV16pyjT)**
 - Inquiries: open a GitHub issue on `nebhanval/lactok`.
 
 ---

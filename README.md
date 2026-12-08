@@ -6,6 +6,7 @@
 [![Binaries](https://img.shields.io/github/actions/workflow/status/nebhanval/lactok/release.yml?style=flat-square&label=binaries)](https://github.com/nebhanval/lactok/actions)
 [![Zero Crates](https://img.shields.io/badge/rust-0%20crates-1f2937?style=flat-square&logo=rust&logoColor=38bdf8)](Cargo.toml)
 [![License](https://img.shields.io/badge/license-AGPL--3.0%20%2F%20Commercial-2563eb?style=flat-square)](COMMERCIAL_LICENSE.md)
+[![Polar.sh](https://img.shields.io/badge/Pro%20Pack%20%26%20License-Polar.sh-16a34a?style=flat-square)](https://buy.polar.sh/polar_cl_wUl4QyQrIvwf12UkMzQL92LGvn2R8VtUH45TV16pyjT)
 
 Pure-Rust, zero-dependency token compressor and stdio MCP proxy for LLM coding agents. Cuts **70%–99.8% of input tokens** on logs, NDJSON/JSON, test runs, CLI tables, CSV, and SQL dumps in **~1–10 ms** — zero GPU, zero extra LLM calls, **100% anomaly recall** (or **100% byte-exact `--lossless`**).
 
@@ -109,5 +110,5 @@ Ready-to-use hook & MCP templates are included in [hooks/](hooks/).
 ## License & Commercial Use
 
 - **Open Source:** GNU **AGPL-3.0** ([LICENSE](LICENSE)).
-- **Pro Pack (\$29) & Commercial Licenses (\$149 Indie / \$499/yr Enterprise):** See [COMMERCIAL_LICENSE.md](COMMERCIAL_LICENSE.md).
+- **Pro Pack (\$29) & Commercial Licenses (\$149 Indie / \$499/yr Enterprise):** Pre-built binary, Claude Code / Cursor / MCP presets, interactive demo & proprietary licensing → **[Buy on Polar.sh](https://buy.polar.sh/polar_cl_wUl4QyQrIvwf12UkMzQL92LGvn2R8VtUH45TV16pyjT)** (details in [COMMERCIAL_LICENSE.md](COMMERCIAL_LICENSE.md)).
 - Companion project for cold binary log storage (`65.5 GB -> 488 MB`): [laclog](https://github.com/nebhanval/laclog).
